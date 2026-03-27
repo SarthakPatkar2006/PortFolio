@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Sarthak Patkar — CS & AI Undergrad at VIT Pune. Backend Developer, DSA Enthusiast, IoT Engineer, Patent Holder."/>
+  <title>Sarthak Patkar — Portfolio</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-name">SP_</div>
+    <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+    <div class="loader-pct">0%</div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <a class="nav-logo" href="#home" data-page="home">SP<span>_</span></a>
+    <ul class="nav-links">
+      <li><a href="#home"         data-page="home">Home</a></li>
+      <li><a href="#about"        data-page="about">About</a></li>
+      <li><a href="#skills"       data-page="skills">Skills</a></li>
+      <li><a href="#projects"     data-page="projects">Projects</a></li>
+      <li><a href="#achievements" data-page="achievements">Achievements</a></li>
+      <li><a href="#education"    data-page="education">Education</a></li>
+    </ul>
+    <a class="nav-cta" href="#contact" data-page="contact">Contact →</a>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav">
+    <a href="#home"         data-page="home">Home</a>
+    <a href="#about"        data-page="about">About</a>
+    <a href="#skills"       data-page="skills">Skills</a>
+    <a href="#projects"     data-page="projects">Projects</a>
+    <a href="#achievements" data-page="achievements">Achievements</a>
+    <a href="#education"    data-page="education">Education</a>
+    <a href="#contact"      data-page="contact">Contact</a>
+  </div>
+
+  <!-- ========================================================
+       PAGE: HOME
+       ======================================================== -->
+  <div class="page" id="page-home">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-left">
+        <div class="hero-avail">
+          <span class="avail-dot"></span>
+          Turning Logic into Real-World Systems
+        </div>
+
+        <h1 class="hero-name">
+          SARTHAK
+          <span class="l2">PATKAR</span>
+          <span class="l3">.</span>
+        </h1>
+
+        <p class="hero-tagline">
+          <strong><span id="typed-role">CS &amp; AI Undergrad</span><span class="caret"></span></strong><br>
+          Building scalable systems, solving algorithmic challenges,<br>
+          and engineering real-world IoT solutions from Pune, India.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#projects" data-page="projects">View Projects →</a>
+          <a class="btn btn-ghost" href="#contact"  data-page="contact">Get in Touch</a>
+        </div>
+
+        <div class="hero-socials">
+          <span class="hero-socials-label">Find me on</span>
+          <a class="soc-btn" href="https://www.linkedin.com/in/sarthak-patkar-2b1150378/" target="_blank" rel="noopener" title="LinkedIn">in</a>
+          <a class="soc-btn" href="https://github.com/SarthakPatkar2006" target="_blank" rel="noopener" title="GitHub">gh</a>
+          <a class="soc-btn" href="https://leetcode.com/u/fXvj5Zv0Il/" target="_blank" rel="noopener" title="LeetCode">lc</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="stat-box reveal">
+          <div class="stat-num">9.23</div>
+          <div class="stat-lbl">CGPA / 10</div>
+        </div>
+       
+        <div class="stat-box reveal">
+          <div class="stat-num">2</div>
+          <div class="stat-lbl">Patent Filed</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK LINKS -->
+    <div class="home-sections">
+      <div class="eyebrow reveal">Explore</div>
+      <div class="home-grid">
+        <div class="card hq-card reveal">
+          <span class="hq-icon">⚡</span>
+          <div class="hq-title">Skills & Stack</div>
+          <p class="hq-text">C++, Python, Node.js, MongoDB, Express.js, ESP32 and more across languages, frameworks and embedded systems.</p>
+          <a class="hq-link" href="#skills" data-page="skills">View Skills →</a>
+        </div>
+        <div class="card hq-card reveal">
+          <span class="hq-icon">🛠️</span>
+          <div class="hq-title">Projects</div>
+          <p class="hq-text">From DSA-powered real estate search to a full-stack social platform and a patent-filed IoT medicine dispenser.</p>
+          <a class="hq-link" href="#projects" data-page="projects">View Projects →</a>
+        </div>
+        <div class="card hq-card reveal">
+          <span class="hq-icon">🏆</span>
+          <div class="hq-title">Achievements</div>
+          <p class="hq-text">400+ LeetCode problems, 97.79 percentile in MHT-CET, HackerRank SQL certified, utility patent holder.</p>
+          <a class="hq-link" href="#achievements" data-page="achievements">View Achievements →</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2025 Sarthak Patkar. All rights reserved.</p>
+      <p>Made with <span class="f-heart">♥</span> in Pune, India</p>
+    </footer>
+  </div>
+
+  <!-- ========================================================
+       PAGE: ABOUT
+       ======================================================== -->
+  <div class="page" id="page-about">
+    <div class="container">
+      <div class="section">
+        <div class="eyebrow reveal">Who I Am</div>
+        <h2 class="sec-title reveal">About <span class="ghost">Me</span></h2>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="reveal">I'm a <strong>second-year Computer Science &amp; AI undergraduate</strong> at Vishwakarma Institute of Technology, Pune — currently maintaining a 9.23 CGPA with an SGPA of 9.48 in my latest semester.</p>
+            <p class="reveal">My work spans <strong>competitive programming</strong>, backend web development, and embedded systems. I enjoy building things that solve real problems — from optimizing data retrieval algorithms to engineering IoT devices that have reached the point of a <strong>filed utility patent</strong> (2025).</p>
+            <p class="reveal">On the software side, I build with <strong>Node.js, Express.js, and MongoDB</strong> for full-stack web applications, and I'm deeply invested in data structures and algorithms — having solved 400+ problems on LeetCode and achieving 97.79 percentile in MHT-CET.</p>
+            <p class="reveal">I believe in writing code that is clean, efficient and purposeful. Whether it's a REST API, a search algorithm, or an embedded control system — precision and thoughtful design matter.</p>
+            <div class="reveal" style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
+              <a class="btn btn-solid" href="#projects" data-page="projects">See My Work →</a>
+              <a class="btn btn-ghost" href="mailto:patkarsarthak2006@gmail.com">Email Me</a>
+            </div>
+          </div>
+
+          <div>
+            <div class="d-row reveal"><span class="d-label">Name</span><span class="d-val">Sarthak Patkar</span></div>
+            <div class="d-row reveal"><span class="d-label">Role</span><span class="d-val">CS &amp; AI Undergraduate</span></div>
+            <div class="d-row reveal"><span class="d-label">College</span><span class="d-val">VIT Pune</span></div>
+            <div class="d-row reveal"><span class="d-label">CGPA</span><span class="d-val hi">9.23 / 10</span></div>
+            <div class="d-row reveal"><span class="d-label">SGPA</span><span class="d-val hi">9.48 (Latest)</span></div>
+            <div class="d-row reveal"><span class="d-label">Location</span><span class="d-val">Pune, India</span></div>
+            <div class="d-row reveal"><span class="d-label">Phone</span><span class="d-val">+91 77219 05736</span></div>
+            <div class="d-row reveal"><span class="d-label">Email</span><span class="d-val" style="font-size:.82rem">patkarsarthak2006@gmail.com</span></div>
+            <div class="d-row reveal"><span class="d-label">Languages</span><span class="d-val">English, Hindi</span></div>
+            <div class="d-row reveal"><span class="d-label">Status</span><span class="d-val hi">● Open to Opportunities</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2025 Sarthak Patkar. All rights reserved.</p>
+      <p>Made with <span class="f-heart">♥</span> in Pune, India</p>
+    </footer>
+  </div>
+
+  <!-- ========================================================
+       PAGE: SKILLS
+       ======================================================== -->
+  <div class="page" id="page-skills">
+    <div class="container">
+      <div class="section">
+        <div class="eyebrow reveal">What I Work With</div>
+        <h2 class="sec-title reveal">Tech <span class="ghost">Stack</span></h2>
+
+        <div class="skills-grid">
+          <div class="card skill-card">
+            <span class="sk-icon">⚡</span>
+            <div class="sk-title">Languages</div>
+            <div class="sk-tags">
+              <span class="tag">C++</span>
+              <span class="tag">Python</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">C</span>
+            </div>
+          </div>
+          <div class="card skill-card">
+            <span class="sk-icon">🧩</span>
+            <div class="sk-title">Frameworks & Libraries</div>
+            <div class="sk-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Pandas</span>
+            </div>
+          </div>
+          <div class="card skill-card">
+            <span class="sk-icon">🗄️</span>
+            <div class="sk-title">Databases</div>
+            <div class="sk-tags">
+              <span class="tag">MongoDB</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Mongoose</span>
+            </div>
+          </div>
+          <div class="card skill-card">
+            <span class="sk-icon">🛠️</span>
+            <div class="sk-title">Tools & Platforms</div>
+            <div class="sk-tags">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">REST APIs</span>
+            </div>
+          </div>
+          <div class="card skill-card">
+            <span class="sk-icon">🔌</span>
+            <div class="sk-title">Machine Learning</div>
+            <div class="sk-tags">
+              <span class="tag cyan">Python</span>
+              <span class="tag cyan">Numpy</span>
+              <span class="tag cyan">Pandas</span>
+              <span class="tag cyan">SckitLearn</span>
+            </div>
+          </div>
+          <div class="card skill-card">
+            <span class="sk-icon">🧠</span>
+            <div class="sk-title">Core CS</div>
+            <div class="sk-tags">
+              <span class="tag yellow">DSA</span>
+              <span class="tag yellow">Algorithms</span>
+              <span class="tag yellow">JWT Auth</span>
+              <span class="tag yellow">System Design</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proficiency bars -->
+        <div class="skill-bars">
+          <div class="eyebrow reveal" style="margin-bottom:2rem;">Proficiency</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:2.5rem 4rem;">
+            <div>
+              <div class="sb-item reveal">
+                <div class="sb-info"><span class="sb-name">C++ / DSA</span><span class="sb-pct">90%</span></div>
+                <div class="sb-track"><div class="sb-fill" data-pct="90"></div></div>
+              </div>
+              <div class="sb-item reveal">
+                <div class="sb-info"><span class="sb-name">JavaScript / Node.js</span><span class="sb-pct">80%</span></div>
+                <div class="sb-track"><div class="sb-fill" data-pct="80"></div></div>
+              </div>
+              <div class="sb-item reveal">
+                <div class="sb-info"><span class="sb-name">Python</span><span class="sb-pct">75%</span></div>
+                <div class="sb-track"><div class="sb-fill" data-pct="75"></div></div>
+              </div>
+              <div class="sb-item reveal">
+                <div class="sb-info"><span class="sb-name">MongoDB / MySQL</span><span class="sb-pct">78%</span></div>
+                <div class="sb-track"><div class="sb-fill" data-pct="78"></div></div>
+              </div>
+            </div>
+            <div>
+              <div class="sb-item reveal">
+                <div class="sb-info"><span class="sb-name">Embedded C / IoT</span><span class="sb-pct">72%</span></div>
+                <div class="sb-track"><div class="sb-fill" data-pct="72"></div></div>
+              </div>
+              <div class="sb-item reveal">
+                <div class="sb-info"><span class="sb-name">REST API Design</span><span class="sb-pct">82%</span></div>
+                <div class="sb-track"><div class="sb-fill" data-pct="82"></div></div>
+              </div>
+              <div class="sb-item reveal">
+                <div class="sb-info"><span class="sb-name">Problem Solving</span><span class="sb-pct">88%</span></div>
+                <div class="sb-track"><div class="sb-fill" data-pct="88"></div></div>
+              </div>
+              <div class="sb-item reveal">
+                <div class="sb-info"><span class="sb-name">Git / Version Control</span><span class="sb-pct">80%</span></div>
+                <div class="sb-track"><div class="sb-fill" data-pct="80"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2025 Sarthak Patkar. All rights reserved.</p>
+      <p>Made with <span class="f-heart">♥</span> in Pune, India</p>
+    </footer>
+  </div>
+
+  <!-- ========================================================
+       PAGE: PROJECTS
+       ======================================================== -->
+  <div class="page" id="page-projects">
+    <div class="container">
+      <div class="section">
+        <div class="eyebrow reveal">What I've Built</div>
+        <h2 class="sec-title reveal">Projects <span class="ghost">&amp; Work</span></h2>
+
+        <div class="proj-grid">
+
+          <!-- FEATURED: IoT Patent -->
+          <div class="card proj-card wide">
+            <div class="wide-inner">
+              <div>
+                <div class="proj-num">Project 03</div>
+                <div class="proj-badge">🏅 Utility Patent Filed — 2025</div>
+                <span class="proj-type">IoT / Embedded Systems</span>
+                <h3 class="proj-title">Smart Medicine Dispenser<br>with Digital Operator</h3>
+                <p class="proj-desc">An IoT-based automated medicine dispenser integrating Wi-Fi connectivity, RTC modules, and servo motors for precise medication delivery. Developed a real-time scheduling system with push notification alerts that significantly reduces missed medications and eliminates manual dose tracking. The hardware-software co-design journey went all the way from prototype to a filed utility patent.</p>
+                <div class="proj-stack">
+                  <span class="tag cyan">ESP32</span>
+                  <span class="tag cyan">Embedded C</span>
+                  <span class="tag cyan">RTC Module</span>
+                  <span class="tag cyan">WiFi</span>
+                  <span class="tag cyan">Servo Motors</span>
+                  <span class="tag pink">IoT</span>
+                </div>
+              </div>
+              <div class="proj-visual">
+                <svg width="130" height="130" viewBox="0 0 130 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="35" y="10" width="60" height="90" rx="6" stroke="#78ff50" stroke-width="1.2"/>
+                  <rect x="47" y="28" width="36" height="6" rx="2" fill="#78ff50" opacity="0.35"/>
+                  <rect x="47" y="42" width="36" height="6" rx="2" fill="#78ff50" opacity="0.25"/>
+                  <rect x="47" y="56" width="36" height="6" rx="2" fill="#78ff50" opacity="0.15"/>
+                  <rect x="55" y="72" width="20" height="16" rx="3" stroke="#50eeff" stroke-width="1"/>
+                  <circle cx="65" cy="112" r="8" stroke="#50eeff" stroke-width="1.2"/>
+                  <line x1="65" y1="100" x2="65" y2="104" stroke="#50eeff" stroke-width="1.5"/>
+                  <circle cx="95" cy="28" r="13" stroke="#ff4d8f" stroke-width="1" stroke-dasharray="3 2"/>
+                  <text x="90" y="33" fill="#ff4d8f" font-size="12" font-family="monospace" font-weight="bold">!</text>
+                  <circle cx="19" cy="55" r="6" stroke="#78ff50" stroke-width="1" opacity="0.5"/>
+                  <line x1="25" y1="55" x2="35" y2="55" stroke="#78ff50" stroke-width="1" opacity="0.5"/>
+                  <circle cx="111" cy="55" r="6" stroke="#78ff50" stroke-width="1" opacity="0.5"/>
+                  <line x1="95" y1="55" x2="105" y2="55" stroke="#78ff50" stroke-width="1" opacity="0.5"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- SocialHub -->
+          <div class="card proj-card">
+            <div class="proj-num">Project 02</div>
+            <span class="proj-type">Full-Stack Web Application</span>
+            <h3 class="proj-title">SocialHub</h3>
+            <p class="proj-desc">A full-stack social media platform enabling user registration, login, post creation, and image uploads. Designed and implemented RESTful APIs with Node.js and Express.js, utilized MongoDB and Mongoose for persistent storage, and implemented JWT-based authentication with protected routes.</p>
+            <div class="proj-stack">
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Mongoose</span>
+              <span class="tag yellow">JWT</span>
+              <span class="tag yellow">REST API</span>
+            </div>
+          </div>
+
+          <!-- Real Estate -->
+          <div class="card proj-card">
+            <div class="proj-num">Project 01</div>
+            <span class="proj-type">Data Structures & Algorithms</span>
+            <h3 class="proj-title">Real Estate Property Search</h3>
+            <p class="proj-desc">A property search application using efficient searching and sorting algorithms for real-estate datasets. Implements property filtering by price range, location, and property type with optimized data structures and algorithmic optimization for time-efficient retrieval.</p>
+            <div class="proj-stack">
+              <span class="tag">C++</span>
+              <span class="tag yellow">DSA</span>
+              <span class="tag yellow">Sorting Algorithms</span>
+              <span class="tag yellow">Search Algorithms</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2025 Sarthak Patkar. All rights reserved.</p>
+      <p>Made with <span class="f-heart">♥</span> in Pune, India</p>
+    </footer>
+  </div>
+
+  <!-- ========================================================
+       PAGE: ACHIEVEMENTS
+       ======================================================== -->
+  <div class="page" id="page-achievements">
+    <div class="container">
+      <div class="section">
+        <div class="eyebrow reveal">By the Numbers</div>
+        <h2 class="sec-title reveal">Achievements <span class="ghost">&amp; Certs</span></h2>
+
+        <div class="ach-grid">
+          <div class="card ach-card">
+            <span class="ach-icon">🧩</span>
+            <div class="ach-val" ></div>
+            <div class="ach-desc">Ranked in the Top 5% of the College<br></div>
+          </div>
+          <div class="card ach-card">
+            <span class="ach-icon">📜</span>
+            <div class="ach-val" data-count="2">0</div>
+            <div class="ach-desc">Utility Patent<br>Filed (2025)</div>
+          </div>
+          <div class="card ach-card">
+            <span class="ach-icon">🏆</span>
+            <div class="ach-val" data-count="97.79" data-suffix="">0</div>
+            <div class="ach-desc">Percentile in<br>MHT-CET</div>
+          </div>
+          <div class="card ach-card">
+            <span class="ach-icon">🎖️</span>
+            <div class="ach-val" data-count="9" data-suffix=".23">0</div>
+            <div class="ach-desc">Current CGPA<br>out of 10.0</div>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="eyebrow reveal" style="margin-top:4rem;margin-bottom:1.5rem;">Certifications</div>
+        <div class="cert-list">
+          <div class="cert-item reveal">
+            <div class="cert-left">
+              <div class="cert-icon-wrap">🟢</div>
+              <div>
+                <div class="cert-name">SQL Certification</div>
+                <div class="cert-issuer">HackerRank · Verified</div>
+              </div>
+            </div>
+            <div class="cert-badge">Verified ✓</div>
+          </div>
+          <div class="cert-item reveal">
+            <div class="cert-left">
+              <div class="cert-icon-wrap">🏅</div>
+              <div>
+                <div class="cert-name">Utility Patent — Smart Medicine Dispenser</div>
+                <div class="cert-issuer">Indian Patent Office · Filed 2025</div>
+              </div>
+            </div>
+            <div class="cert-badge">Patent Filed ✓</div>
+          </div>
+          <div class="cert-item reveal">
+            <div class="cert-left">
+              <div class="cert-icon-wrap">⚡</div>
+              <div>
+                <div class="cert-name"> Problem Solving Certification By HackerRank</div>
+                <div class="cert-issuer"> Data Structures & Algorithms</div>
+              </div>
+            </div>
+            <div class="cert-badge">Active ✓</div>
+          </div>
+          <div class="cert-item reveal">
+            <div class="cert-left">
+              <div class="cert-icon-wrap">🎯</div>
+              <div>
+                <div class="cert-name">MHT-CET 97.79 Percentile</div>
+                <div class="cert-issuer">Maharashtra State CET Cell · Engineering Entrance</div>
+              </div>
+            </div>
+            <div class="cert-badge">97.79 Percentile</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2025 Sarthak Patkar. All rights reserved.</p>
+      <p>Made with <span class="f-heart">♥</span> in Pune, India</p>
+    </footer>
+  </div>
+
+  <!-- ========================================================
+       PAGE: EDUCATION
+       ======================================================== -->
+  <div class="page" id="page-education">
+    <div class="container">
+      <div class="section">
+        <div class="eyebrow reveal">Academic Background</div>
+        <h2 class="sec-title reveal">Education <span class="ghost">Journey</span></h2>
+
+        <div class="edu-list">
+          <div class="edu-card reveal">
+            <div>
+              <div class="edu-deg">B.Tech — Computer Science Engineering (AI)</div>
+              <div class="edu-inst">Vishwakarma Institute of Technology, Pune</div>
+              <div class="edu-period">Aug 2024 — Present &nbsp;·&nbsp; SGPA: 9.48 (Latest Semester)</div>
+            </div>
+            <div class="edu-score">
+              <div class="edu-score-num">9.23</div>
+              <div class="edu-score-lbl">CGPA / 10</div>
+            </div>
+          </div>
+
+          <div class="edu-card reveal">
+            <div>
+              <div class="edu-deg">HSC — Class XII (Science)</div>
+              <div class="edu-inst">Maharashtra State Board of Secondary & Higher Secondary Education</div>
+              <div class="edu-period">Higher Secondary Certificate Examination</div>
+            </div>
+            <div class="edu-score">
+              <div class="edu-score-num">81.17%</div>
+              <div class="edu-score-lbl">Score</div>
+            </div>
+          </div>
+
+          <div class="edu-card reveal">
+            <div>
+              <div class="edu-deg">SSC — Class X</div>
+              <div class="edu-inst">Maharashtra State Board of Secondary & Higher Secondary Education</div>
+              <div class="edu-period">Secondary School Certificate Examination</div>
+            </div>
+            <div class="edu-score">
+              <div class="edu-score-num">94.40%</div>
+              <div class="edu-score-lbl">Score</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Extra info -->
+        <div style="margin-top:4rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;">
+          <div class="card hq-card reveal">
+            <span class="hq-icon">🎓</span>
+            <div class="hq-title">Specialization</div>
+            <p class="hq-text">Artificial Intelligence track within Computer Science Engineering, with coursework in ML, algorithms, and intelligent systems.</p>
+          </div>
+          <div class="card hq-card reveal">
+            <span class="hq-icon">📊</span>
+            <div class="hq-title">Academic Performance</div>
+            <p class="hq-text">Consistently top-tier grades with a 9.48 SGPA in the latest semester and an overall 9.23 CGPA.</p>
+          </div>
+          <div class="card hq-card reveal">
+            <span class="hq-icon">🔬</span>
+            <div class="hq-title">Research & Innovation</div>
+            <p class="hq-text">Beyond coursework — filed a utility patent in 2025 for the Smart Medicine Dispenser IoT project developed during studies.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2025 Sarthak Patkar. All rights reserved.</p>
+      <p>Made with <span class="f-heart">♥</span> in Pune, India</p>
+    </footer>
+  </div>
+
+  <!-- ========================================================
+       PAGE: CONTACT
+       ======================================================== -->
+  <div class="page" id="page-contact">
+    <div class="container">
+      <div class="section">
+        <div class="contact-top">
+          <div class="eyebrow reveal" style="justify-content:center;">Get in Touch</div>
+          <h2 class="sec-title reveal" style="text-align:center;margin-bottom:1rem;">Let's <span class="ghost">Connect</span></h2>
+          <p class="reveal" style="color:var(--muted);font-size:.95rem;line-height:1.8;margin-bottom:.5rem;">
+            Open to internship opportunities, research collaborations, and interesting projects.
+          </p>
+          <a class="contact-email reveal" href="mailto:patkarsarthak2006@gmail.com">
+            patkarsarthak2006@gmail.com
+          </a>
+          <div class="social-row reveal">
+            <a class="soc-full" href="https://linkedin.com/in/sarthak-patkar" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="soc-full" href="https://github.com/sarthak-patkar" target="_blank" rel="noopener">GitHub</a>
+            <a class="soc-full" href="https://leetcode.com/sarthak-patkar" target="_blank" rel="noopener">LeetCode</a>
+            <a class="soc-full" href="tel:+917721905736">+91 77219 05736</a>
+          </div>
+        </div>
+
+        <!-- Info cards -->
+        <div class="contact-info-grid">
+          <div class="card ci-card reveal">
+            <span class="ci-icon">📍</span>
+            <div class="ci-title">Location</div>
+            <p class="ci-text">Pune, Maharashtra, India<br>Available for remote &amp; on-site roles.</p>
+          </div>
+          <div class="card ci-card reveal">
+            <span class="ci-icon">📞</span>
+            <div class="ci-title">Phone</div>
+            <p class="ci-text">+91 77219 05736</p>
+            <a class="ci-link" href="tel:+917721905736">Call Now →</a>
+          </div>
+          <div class="card ci-card reveal">
+            <span class="ci-icon">✉️</span>
+            <div class="ci-title">Email</div>
+            <p class="ci-text">patkarsarthak2006@gmail.com</p>
+            <a class="ci-link" href="mailto:patkarsarthak2006@gmail.com">Send Email →</a>
+          </div>
+          <div class="card ci-card reveal">
+            <span class="ci-icon">⏱️</span>
+            <div class="ci-title">Response Time</div>
+            <p class="ci-text">Usually within 24 hours on business days.</p>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="form-section reveal">
+          <div class="form-title">Send a Message</div>
+          <form id="contact-form">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="f-name">Your Name</label>
+                <input id="f-name" type="text" placeholder="Jane Smith" required/>
+              </div>
+              <div class="form-field">
+                <label for="f-email">Your Email</label>
+                <input id="f-email" type="email" placeholder="jane@company.com" required/>
+              </div>
+              <div class="form-field">
+                <label for="f-subject">Subject</label>
+                <input id="f-subject" type="text" placeholder="Internship Opportunity"/>
+              </div>
+              <div class="form-field">
+                <label for="f-company">Company / College</label>
+                <input id="f-company" type="text" placeholder="Acme Corp"/>
+              </div>
+              <div class="form-field full">
+                <label for="f-msg">Message</label>
+                <textarea id="f-msg" rows="5" placeholder="Hi Sarthak, I'd love to discuss..." required></textarea>
+              </div>
+            </div>
+            <button class="btn btn-solid form-submit" type="submit">Send Message →</button>
+            <div id="form-msg" class="form-msg"></div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2025 Sarthak Patkar. All rights reserved.</p>
+      <p>Made with <span class="f-heart">♥</span> in Pune, India</p>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
